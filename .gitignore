@@ -1,0 +1,15 @@
+# Dependencias
+node_modules/
+backend/node_modules/
+sistema-kardex-frontend/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Variables de entorno (si tienes credenciales de tu base de datos MySQL)
+.env
+
+# Builds de producción
+sistema-kardex-frontend/build/

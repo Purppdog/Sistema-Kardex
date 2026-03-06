@@ -1,0 +1,25 @@
+{
+   "name": "sistema-kardex",
+   "version": "1.0.0",
+   "description": "Sistema Kardex",
+   "main": "src/app.js",
+   "scripts": {
+      "start": "node src/app.js"
+   },
+   "keywords": [],
+   "author": "",
+   "license": "ISC",
+   "dependencies": {
+      "bcryptjs": "^3.0.3",
+      "body-parser": "^1.19.0",
+      "connect-mongo": "^6.0.0",
+      "cors": "^2.8.5",
+      "express": "^5.2.1",
+      "express-session": "^1.19.0",
+      "joi": "^18.0.2",
+      "mongoose": "^9.2.2",
+      "mysql2": "^3.18.0",
+      "react-router-dom": "^7.13.1",
+      "winston": "^3.19.0"
+   }
+}
