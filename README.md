@@ -85,3 +85,5 @@ El sistema fue desarrollado utilizando tecnologías web como JavaScript, HTML y 
 Uso del proyecto
 
 Este proyecto puede ser utilizado con fines educativos, de aprendizaje o como base para el desarrollo de sistemas de inventario más completos.
+
+MENCIONAR PARA PEDIR LA BASE DE DATOS :)
